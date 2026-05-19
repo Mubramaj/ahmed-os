@@ -5,6 +5,7 @@ published_one:
   excerpt: A first published post used in tests.
   published: true
   published_at: <%= 2.days.ago.iso8601 %>
+  views_count: 0
 
 published_two:
   title: Second Published Post
@@ -13,6 +14,7 @@ published_two:
   excerpt: A second published post used in tests.
   published: true
   published_at: <%= 1.day.ago.iso8601 %>
+  views_count: 0
 
 draft_one:
   title: A Draft In Progress
@@ -21,3 +23,4 @@ draft_one:
   excerpt: A draft used to verify scope filtering.
   published: false
   published_at:
+  views_count: 0

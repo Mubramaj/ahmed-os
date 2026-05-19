@@ -348,3 +348,6 @@ body.admin--auth .admin-main {
   outline: none;
   border-color: var(--accent);
 }
+
+.views-count--high { color: #16a34a; font-weight: 600; } /* green-600 */
+.views-count--low  { color: #dc2626; }                   /* red-600 */

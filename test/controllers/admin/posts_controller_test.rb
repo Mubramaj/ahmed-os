@@ -3,11 +3,19 @@ require "test_helper"
 class Admin::PostsControllerTest < ActionDispatch::IntegrationTest
   setup do
     @post = posts(:published_one)
+    sign_in_as(users(:one))
   end
 
   test "index renders" do
     get admin_posts_url
     assert_response :success
+  end
+
+  test "index shows view count for each post" do
+    get admin_posts_url
+    assert_response :success
+    assert_match "Views", response.body
+    assert_match @post.views_count.to_s, response.body
   end
 
   test "new renders" do
